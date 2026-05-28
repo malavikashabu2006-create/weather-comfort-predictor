@@ -108,4 +108,3 @@ if st.button(f"🚀 Predict Comfort Score via {selected_model_type}", use_contai
     # Render Result Card
     st.markdown("<h3 style='color: #1F4E78;'>🎯 Model Prediction Output:</h3>", unsafe_allow_html=True)
     st.success(f"📊 **Predicted Outdoor Comfort Score ({selected_model_type}):** {final_score:.2f} / 10.0")
-    
